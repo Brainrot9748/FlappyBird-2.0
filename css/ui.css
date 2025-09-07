@@ -1,0 +1,12 @@
+#restartBtn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #ffcc00;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+#restartBtn:hover {
+    background-color: #ffaa00;
+}

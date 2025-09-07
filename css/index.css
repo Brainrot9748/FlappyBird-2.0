@@ -1,0 +1,7 @@
+@import url("board.css");
+@import url("ui.css");
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
